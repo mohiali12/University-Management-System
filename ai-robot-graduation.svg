@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <!-- Graduation Cap -->
+  <g id="graduation-cap">
+    <!-- Cap Base -->
+    <ellipse cx="200" cy="120" rx="120" ry="15" fill="#2c3e50" stroke="#34495e" stroke-width="2"/>
+    <!-- Cap Top -->
+    <polygon points="80,120 320,120 300,100 100,100" fill="#34495e" stroke="#2c3e50" stroke-width="2"/>
+    <!-- Tassel -->
+    <line x1="320" y1="110" x2="340" y2="90" stroke="#e74c3c" stroke-width="3"/>
+    <circle cx="340" cy="90" r="4" fill="#e74c3c"/>
+  </g>
+
+  <!-- Robot Head -->
+  <g id="robot-head">
+    <!-- Head Base -->
+    <rect x="150" y="140" width="100" height="80" rx="15" ry="15" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="2"/>
+    
+    <!-- Eyes -->
+    <circle cx="170" cy="170" r="12" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+    <circle cx="230" cy="170" r="12" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+    <circle cx="170" cy="170" r="6" fill="#ffffff"/>
+    <circle cx="230" cy="170" r="6" fill="#ffffff"/>
+    
+    <!-- Smile -->
+    <path d="M 180 195 Q 200 205 220 195" stroke="#2c3e50" stroke-width="3" fill="none" stroke-linecap="round"/>
+    
+    <!-- Antennas -->
+    <line x1="165" y1="140" x2="165" y2="125" stroke="#95a5a6" stroke-width="3"/>
+    <line x1="235" y1="140" x2="235" y2="125" stroke="#95a5a6" stroke-width="3"/>
+    <circle cx="165" cy="125" r="3" fill="#e74c3c"/>
+    <circle cx="235" cy="125" r="3" fill="#e74c3c"/>
+  </g>
+
+  <!-- Robot Body -->
+  <g id="robot-body">
+    <!-- Neck -->
+    <rect x="185" y="220" width="30" height="20" fill="#bdc3c7" stroke="#95a5a6" stroke-width="2"/>
+    
+    <!-- Main Body -->
+    <ellipse cx="200" cy="320" rx="80" ry="60" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="2"/>
+    
+    <!-- AI Badge -->
+    <circle cx="200" cy="320" r="25" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+    <text x="200" y="328" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#ffffff">AI</text>
+    
+    <!-- Body Details -->
+    <rect x="160" y="290" width="8" height="8" rx="2" fill="#95a5a6"/>
+    <rect x="232" y="290" width="8" height="8" rx="2" fill="#95a5a6"/>
+    <rect x="160" y="350" width="8" height="8" rx="2" fill="#95a5a6"/>
+    <rect x="232" y="350" width="8" height="8" rx="2" fill="#95a5a6"/>
+  </g>
+
+  <!-- Arms -->
+  <g id="arms">
+    <!-- Left Arm -->
+    <ellipse cx="120" cy="300" rx="15" ry="40" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="2"/>
+    <circle cx="120" cy="340" r="12" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="2"/>
+    
+    <!-- Right Arm -->
+    <ellipse cx="280" cy="300" rx="15" ry="40" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="2"/>
+    <circle cx="280" cy="340" r="12" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="2"/>
+    
+    <!-- Pointer Stick (Left Hand) -->
+    <line x1="108" y1="340" x2="60" y2="280" stroke="#8b4513" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="60" cy="280" r="3" fill="#8b4513"/>
+  </g>
+
+  <!-- Lower Body -->
+  <g id="lower-body">
+    <!-- Waist -->
+    <rect x="180" y="380" width="40" height="15" rx="7" fill="#bdc3c7" stroke="#95a5a6" stroke-width="2"/>
+    
+    <!-- Legs -->
+    <ellipse cx="185" cy="430" rx="12" ry="35" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="2"/>
+    <ellipse cx="215" cy="430" rx="12" ry="35" fill="#ecf0f1" stroke="#bdc3c7" stroke-width="2"/>
+    
+    <!-- Feet -->
+    <ellipse cx="185" cy="470" rx="18" ry="8" fill="#2c3e50" stroke="#34495e" stroke-width="2"/>
+    <ellipse cx="215" cy="470" rx="18" ry="8" fill="#2c3e50" stroke="#34495e" stroke-width="2"/>
+  </g>
+
+  <!-- Decorative Elements -->
+  <g id="decorations">
+    <!-- Sparkles around the robot -->
+    <g fill="#f1c40f" opacity="0.8">
+      <polygon points="80,200 85,210 90,200 85,190" transform="rotate(45 85 200)"/>
+      <polygon points="320,250 325,260 330,250 325,240" transform="rotate(-30 325 250)"/>
+      <polygon points="100,350 105,360 110,350 105,340" transform="rotate(60 105 350)"/>
+      <polygon points="300,380 305,390 310,380 305,370" transform="rotate(-45 305 380)"/>
+    </g>
+    
+    <!-- Graduation scroll -->
+    <g transform="translate(280, 340)">
+      <rect x="0" y="0" width="25" height="4" rx="2" fill="#f4f4f4" stroke="#ddd" stroke-width="1"/>
+      <circle cx="12.5" cy="2" r="1" fill="#e74c3c"/>
+    </g>
+  </g>
+</svg>

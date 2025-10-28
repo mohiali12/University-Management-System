@@ -1,0 +1,40 @@
+<svg width="300" height="150" viewBox="0 0 300 150" xmlns="http://www.w3.org/2000/svg">
+  <!-- Curved background elements -->
+  <path d="M20 80 Q60 60 100 80 Q140 100 180 80" stroke="#5DADE2" stroke-width="3" fill="none" opacity="0.7"/>
+  <path d="M30 90 Q70 70 110 90 Q150 110 190 90" stroke="#5DADE2" stroke-width="2" fill="none" opacity="0.5"/>
+  <path d="M40 100 Q80 80 120 100 Q160 120 200 100" stroke="#5DADE2" stroke-width="2" fill="none" opacity="0.3"/>
+  
+  <!-- Graduation cap -->
+  <g transform="translate(50, 20)">
+    <!-- Cap base -->
+    <polygon points="0,25 40,15 80,25 80,35 0,35" fill="#2E5BBA"/>
+    <!-- Cap top -->
+    <polygon points="10,15 70,5 70,25 10,25" fill="#2E5BBA"/>
+    <!-- Tassel -->
+    <line x1="75" y1="5" x2="85" y2="0" stroke="#2E5BBA" stroke-width="2"/>
+    <circle cx="85" cy="0" r="2" fill="#2E5BBA"/>
+  </g>
+  
+  <!-- Stars -->
+  <g fill="#5DADE2">
+    <polygon points="200,25 202,31 208,31 203,35 205,41 200,37 195,41 197,35 192,31 198,31" opacity="0.8"/>
+    <polygon points="220,35 221.5,39 225.5,39 222.25,41.5 223.75,45.5 220,43 216.25,45.5 217.75,41.5 214.5,39 218.5,39" opacity="0.9"/>
+    <polygon points="185,45 186,47.5 188.5,47.5 186.75,49 187.75,51.5 185,50 182.25,51.5 183.25,49 181.5,47.5 184,47.5" opacity="0.6"/>
+  </g>
+  
+  <!-- Main text "EduMate" -->
+  <g transform="translate(140, 85)">
+    <!-- "Edu" in dark blue -->
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#2E5BBA">Edu</text>
+    <!-- "Mate" in light blue -->
+    <text x="65" y="0" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#5DADE2">Mate</text>
+  </g>
+  
+  <!-- Subtitle "ARTIFICIAL INTELLIGENCE" -->
+  <text x="150" y="110" font-family="Arial, sans-serif" font-size="12" font-weight="normal" fill="#5DADE2" text-anchor="middle" letter-spacing="2px">ARTIFICIAL INTELLIGENCE</text>
+  
+  <!-- Additional decorative elements -->
+  <circle cx="25" cy="45" r="2" fill="#5DADE2" opacity="0.6"/>
+  <circle cx="35" cy="55" r="1.5" fill="#2E5BBA" opacity="0.4"/>
+  <circle cx="15" cy="65" r="1" fill="#5DADE2" opacity="0.8"/>
+</svg>
